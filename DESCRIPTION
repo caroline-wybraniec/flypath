@@ -1,0 +1,18 @@
+Package: flypath
+Type: Package
+Title: The Title of the Project
+Version: 0.0.0.9000
+Authors@R: c(
+    person(given   = "Caroline",
+           family  = "Wybraniec",
+           role    = c("aut", "cre", "cph"),
+           email   = "caroline.wybraniec@gmail.com",
+           comment = c(ORCID = "0009-0006-5259-640X")))
+Description: A paragraph providing a full description of the project (on 
+    several lines...)
+URL: https://github.com/caroline-wybraniec/flypath
+BugReports: https://github.com/caroline-wybraniec/flypath/issues
+License: GPL (>= 2)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.1.2
